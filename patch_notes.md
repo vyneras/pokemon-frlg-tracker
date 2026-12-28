@@ -1,3 +1,7 @@
+# 4.1.4
+* Fixed an issue where the pack could crash when connecting to AP for auto tracking
+* Fixed an issue with the region connections in Pewter City
+
 # 4.1.3
 ## Bug Fixes
 * Fixed a logic issue with the Lavender Pokemon Center 1F - Balding Man Info location
