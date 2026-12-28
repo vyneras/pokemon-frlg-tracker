@@ -1202,7 +1202,7 @@ REGION_DATA = {
     ["Pewter Museum 1F (East)"] = {
         ["warps"] = {
             ["Pewter Museum 1F East Exit"] = {
-                ["connected_region"] = "Pewter City",
+                ["connected_region"] = "Pewter City (Near Museum)",
                 ["shuffled"] = shuffle_buildings,
                 ["access"] = function()
                     return AccessibilityLevel.Normal
