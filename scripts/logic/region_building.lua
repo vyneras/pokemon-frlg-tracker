@@ -1,7 +1,7 @@
-access_per_region = {}
-access_per_entrance = {}
-access_per_location = {}
-changed_access = true
+local access_per_region = {}
+local access_per_entrance = {}
+local access_per_location = {}
+local changed_access = true
 
 SEAFOAM_ENTRANCES = {
     ["Seafoam Islands North Entrance"] = "Seafoam Islands 1F (Southeast)",
@@ -170,6 +170,7 @@ function region_access(region)
     if access_per_region[region] == nil then
         return AccessibilityLevel.None
     end
+
     return access_per_region[region]
 end
 
@@ -177,6 +178,7 @@ function entrance_access(entrance)
     if access_per_entrance[entrance] == nil then
         return AccessibilityLevel.None
     end
+
     return access_per_entrance[entrance]
 end
 
@@ -184,5 +186,6 @@ function location_access(location)
     if access_per_location[location] == nil then
         return AccessibilityLevel.None
     end
+
     return access_per_location[location]
 end

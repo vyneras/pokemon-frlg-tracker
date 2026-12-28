@@ -23,7 +23,6 @@ function tracker_on_accessibility_updating()
     end
 end
 
-
 function and_access(...)
     local access = AccessibilityLevel.Cleared
     for _, value in pairs({...}) do

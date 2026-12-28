@@ -496,6 +496,7 @@ end
 
 function updatePokemon(pokemon)
     if pokemon then
+        UPDATES_ALLOWED = false
         if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
             print(string.format("updatePokemon: Pokemon - %s", dump_table(pokemon)))
         end
@@ -556,6 +557,8 @@ function updatePokemon(pokemon)
         end
         SEEN_POKEMON = seen_pokemon
         CAUGHT_POKEMON = caught_pokemon
+        update_region_connections()
+        UPDATES_ALLOWED = true
     end
 end
 
